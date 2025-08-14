@@ -1,0 +1,59 @@
+body {
+  background-color: #e7edf5;
+}
+
+.inputs {
+  background-color: white;
+  padding: 15px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 400px;
+  width: 100%;
+  margin-top: 30px;
+  margin: auto;
+}
+
+.signIn-btn {
+  background: linear-gradient(90deg, #007bff, #6a82fb);
+  color: white;
+  padding: 12px 15px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.signIn-btn svg {
+  margin-left: 10px;
+}
+
+.signIn-btn:hover {
+  background: linear-gradient(90deg, #6a82fb, #007bff);
+}
+
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .inputs {
+    padding: 20px;
+  }
+
+  .signIn-btn {
+    padding: 12px;
+    font-size: 14px;
+  }
+}

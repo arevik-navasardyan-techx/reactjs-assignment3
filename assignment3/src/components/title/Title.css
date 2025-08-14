@@ -1,0 +1,14 @@
+h1 {
+  color: #333;
+}
+p {
+  color: #666;
+  margin: 0;
+}
+.title-container {
+  display: flex;
+  flex-direction: column;
+  width: 24em;
+  align-items: center;
+  margin: 25px auto;
+}
