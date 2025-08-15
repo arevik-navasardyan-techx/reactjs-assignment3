@@ -1,14 +1,16 @@
 h1 {
-  color: #333;
+  color: var(--text-dark);
 }
+
 p {
-  color: #666;
+  color: var(--text-gray);
   margin: 0;
 }
+
 .title-container {
   display: flex;
   flex-direction: column;
   width: 24em;
   align-items: center;
-  margin: 25px auto;
+  margin: 7em auto;
 }

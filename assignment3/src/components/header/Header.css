@@ -1,6 +1,6 @@
 .header {
-  background-color: #fff;
-  border-bottom: 1px solid rgb(187, 185, 185);
+  background-color: var(--white);
+  border-bottom: 1px solid var(--border-light);
 }
 
 .header-container {
@@ -23,20 +23,20 @@
   border-radius: 37%;
   width: 33px;
   height: 36px;
-  background-color: #007bff;
+  background-color: var(--blue);
   display: flex;
   align-items: center;
 }
 
 .icon svg {
-  stroke: white;
+  stroke: var(--white);
   margin: auto;
 }
 
 .personal-dashboard h1 {
   font-size: 24px;
   font-weight: bold;
-  color: #333;
+  color: var(--text-dark);
 }
 
 .right-side {
@@ -47,7 +47,7 @@
 .right-text p {
   margin-right: 20px;
   font-size: 16px;
-  color: #555;
+  color: var(--gray-medium);
 }
 
 button {
@@ -55,8 +55,8 @@ button {
   gap: 5px;
   align-items: center;
   padding: 8px 12px;
-  border: 1px solid #8c8e91;
-  color: #555;
+  border: 1px solid var(--border-gray);
+  color: var(--gray-medium);
   font-size: 12px;
   font-weight: bold;
   cursor: pointer;
@@ -64,8 +64,8 @@ button {
 }
 
 button:hover {
-  background-color: #007bff;
-  color: #fff;
+  background-color: var(--blue);
+  color: var(--white);
 }
 
 @media (max-width: 768px) {

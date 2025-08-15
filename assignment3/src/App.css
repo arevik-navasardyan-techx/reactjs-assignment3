@@ -3,3 +3,24 @@
   margin: 0;
   padding: 0;
 }
+:root {
+  --green-light: #e0f9e0;
+  --blue-light: #d3e0ee;
+  --blue: #007bff;
+  --green: #28a745;
+  --text-dark: #333;
+  --text-gray: #666;
+  --white: #fff;
+  --orange: #f88e04;
+  --green-bright: #1dac10;
+  --gray-light: #ccc;
+  --gray-placeholder: #aaa;
+  --border-gray: #8c8e91;
+  --gray-medium: #555;
+  --border-light: rgb(187, 185, 185);
+  --pink: rgb(211, 63, 88);
+  --background-light: #e7edf5;
+  --purple-gradient-start: #6a82fb;
+  --red: red;
+  --shadow: rgba(0, 0, 0, 0.1);
+}

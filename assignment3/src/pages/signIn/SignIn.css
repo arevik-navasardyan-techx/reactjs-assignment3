@@ -1,9 +1,9 @@
 body {
-  background-color: #e7edf5;
+  background-color: var(--background-light);
 }
 
 .inputs {
-  background-color: white;
+  background-color: var(--white);
   padding: 15px;
   border-radius: 5px;
   display: flex;
@@ -17,8 +17,8 @@ body {
 }
 
 .signIn-btn {
-  background: linear-gradient(90deg, #007bff, #6a82fb);
-  color: white;
+  background: linear-gradient(90deg, var(--blue), var(--purple-gradient-start));
+  color: var(--white);
   padding: 12px 15px;
   font-size: 16px;
   font-weight: bold;
@@ -37,11 +37,11 @@ body {
 }
 
 .signIn-btn:hover {
-  background: linear-gradient(90deg, #6a82fb, #007bff);
+  background: linear-gradient(90deg, var(--purple-gradient-start), var(--blue));
 }
 
 .error-message {
-  color: red;
+  color: var(--red);
   font-size: 14px;
   margin-top: 10px;
   text-align: center;
