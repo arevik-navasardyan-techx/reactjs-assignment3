@@ -4,63 +4,63 @@
 }
 
 .header-container {
+  align-items: center;
   display: flex;
   justify-content: space-between;
-  width: 100%;
-  max-width: 100%;
   margin: 0 auto;
-  align-items: center;
+  max-width: 100%;
   padding: 10px 15px;
+  width: 100%;
 }
 
 .left-side {
-  display: flex;
   align-items: center;
+  display: flex;
   gap: 5px;
 }
 
 .icon {
-  border-radius: 37%;
-  width: 33px;
-  height: 36px;
-  background-color: var(--blue);
-  display: flex;
   align-items: center;
+  background-color: var(--blue);
+  border-radius: 37%;
+  display: flex;
+  height: 36px;
+  width: 33px;
 }
 
 .icon svg {
-  stroke: var(--white);
   margin: auto;
+  stroke: var(--white);
 }
 
 .personal-dashboard h1 {
+  color: var(--text-dark);
   font-size: 24px;
   font-weight: bold;
-  color: var(--text-dark);
 }
 
 .right-side {
-  display: flex;
   align-items: center;
+  display: flex;
 }
 
 .right-text p {
-  margin-right: 20px;
-  font-size: 16px;
   color: var(--gray-medium);
+  font-size: 16px;
+  margin-right: 20px;
 }
 
 button {
-  display: flex;
-  gap: 5px;
   align-items: center;
-  padding: 8px 12px;
+  border-radius: 4px;
   border: 1px solid var(--border-gray);
   color: var(--gray-medium);
+  cursor: pointer;
+  display: flex;
   font-size: 12px;
   font-weight: bold;
-  cursor: pointer;
-  border-radius: 4px;
+  gap: 5px;
+  padding: 8px 12px;
 }
 
 button:hover {
@@ -70,8 +70,8 @@ button:hover {
 
 @media (max-width: 768px) {
   .header-container {
-    flex-direction: column;
     align-items: center;
+    flex-direction: column;
   }
 
   .right-side {

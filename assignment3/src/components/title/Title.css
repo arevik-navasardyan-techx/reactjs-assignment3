@@ -8,9 +8,9 @@ p {
 }
 
 .title-container {
+  align-items: center;
   display: flex;
   flex-direction: column;
-  width: 24em;
-  align-items: center;
   margin: 7em auto;
+  width: 24em;
 }
