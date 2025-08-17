@@ -15,6 +15,10 @@ export function UserProvider({ children }) {
   function login(userInfo) {
     localStorage.setItem("currentUser", JSON.stringify(userInfo));
     setUser(userInfo);
+    const newUser = { ...userInfo, id: Date.now() }; // generate unique id
+    localStorage.setItem("currentUser", JSON.stringify(newUser));
+    setUser(newUser);
+    return newUser;
   }
 
   function logout() {

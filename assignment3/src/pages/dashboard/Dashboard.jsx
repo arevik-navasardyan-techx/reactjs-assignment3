@@ -1,12 +1,41 @@
-import "./Dashboard.css";
+import "./Dashboard.css"
 import Card from "../../components/cards/Card";
 import Title from "../../components/title/Title";
 import Activity from "../../components/activities/Activity";
 import Header from "../../components/header/Header";
+import { UserContext } from "../../context/ContextProvider";
 import dayjs from "dayjs";
+import { useContext, useState, useEffect } from "react";
+import { useNavigate, useParams } from "react-router-dom";
 
-export default function Dashboard({ user }) {
-  let { userName, email } = user;
+
+export default function Dashboard() {
+  const { user } = useContext(UserContext);
+  const [currentUser, setCurrentUser] = useState(null);
+  const navigate = useNavigate();
+  const { id } = useParams();
+
+  useEffect(() => {
+    if (user) {
+      setCurrentUser(user);
+    } else {
+      const savedUser = localStorage.getItem("currentUser");
+      if (savedUser) {
+        const parsedUser = JSON.parse(savedUser);
+        if (parsedUser.id.toString() === id) {
+          setCurrentUser(parsedUser);
+        } else {
+          navigate("/");
+        }
+      } else {
+        navigate("/");
+      }
+    }
+  }, [user, id, navigate]);
+
+  if (!currentUser) return <p>Loading...</p>; 
+
+  const { userName, email } = currentUser;
   const today = dayjs().format("dddd, MMMM D, YYYY");
   return (
     <>

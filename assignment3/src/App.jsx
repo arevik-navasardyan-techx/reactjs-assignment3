@@ -1,14 +1,17 @@
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import SignIn from "./pages/signIn/SignIn";
-import { useContext } from "react";
-import { UserContext } from "./context/ContextProvider";
 import Dashboard from "./pages/dashboard/Dashboard";
 
-import "./App.css";
-
 function App() {
-  const { user } = useContext(UserContext);
-
-  return !user ? <SignIn /> : <Dashboard user={user} />;
+  return (
+    <Router>
+      <Routes>
+        <Route path="/" element={<SignIn />} />
+        <Route path="/user/:id" element={<Dashboard />} />
+        <Route path="*" element={<Error />} />
+      </Routes>
+    </Router>
+  );
 }
 
 export default App;

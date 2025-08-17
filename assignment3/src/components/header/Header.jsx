@@ -1,9 +1,18 @@
 import { useContext } from "react";
+import { useNavigate } from "react-router-dom";
 import { UserContext } from "../../context/ContextProvider";
 import "./Header.css";
 
 export default function Header({ userName }) {
   const { logout } = useContext(UserContext);
+  const navigate = useNavigate();
+
+
+  const handleLogout = () => {
+    logout();
+    navigate("/");
+  };
+
   return (
     <>
       <header className="header">
@@ -37,7 +46,7 @@ export default function Header({ userName }) {
               <div className="right-text">
                 <p>Welcome back, {userName}</p>
               </div>
-              <button onClick={logout}>
+              <button onClick={handleLogout}>
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="24"

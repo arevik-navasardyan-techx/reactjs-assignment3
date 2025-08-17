@@ -2,6 +2,7 @@ import Title from "../../components/title/Title";
 import Header from "../../components/header/Header";
 import Input from "../../components/input/Input";
 import { useState, useContext } from "react";
+import { useNavigate } from "react-router-dom";
 import { UserContext } from "../../context/ContextProvider";
 
 import "./SignIn.css";
@@ -11,6 +12,7 @@ export default function SignIn() {
   const [email, setEmail] = useState("");
   const [error, setError] = useState("");
   const { login } = useContext(UserContext);
+  const navigate = useNavigate();
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -19,7 +21,8 @@ export default function SignIn() {
       return;
     }
     setError("");
-    login({ userName, email });
+    const newUser = login({ userName, email });
+    navigate(`/user/${newUser.id}`);
   };
 
   return (
